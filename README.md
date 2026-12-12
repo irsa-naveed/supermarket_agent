@@ -1,8 +1,7 @@
 # Campus Mart Customer Assistant
 
-**Name:** YOUR NAME
-**Roll number:** YOUR ROLL NUMBER
-**Class:** YOUR CLASS
+**Name:** Irsa Naveed
+**Class:** HCCDA-AI? Batch 02
 
 An AI agent for a supermarket. It answers store-policy questions with RAG
 (`search_policy` over `data/store_policy.txt`) and stock/price questions with an
